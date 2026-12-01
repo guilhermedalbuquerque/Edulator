@@ -1,0 +1,5 @@
+1;Ruan Alves;12;7º ano A;1;Hospital das Clínicas;Matemática em ação;1;40
+2;Ana Beatriz;13;8º ano A;1;Hospital das Clínicas;Matemática em ação;2;80
+3;Lucas Costa;13;8º ano A;1;Hospital Infantil;Ciências para a vida;4;240
+4;Maria Clara;14;9º ano B;2;Hospital Infantil;Português em prática;1;40
+5;João Pedro;12;7º ano A;2;Hospital das Clínicas;;0;0
