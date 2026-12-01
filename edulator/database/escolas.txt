@@ -1,0 +1,2 @@
+1;Escola Horizonte;contato@escolahorizonte.edu.br;26123456
+2;Escola Estadual Aurora;secretaria@aurora.edu.br;

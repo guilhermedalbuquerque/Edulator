@@ -1,0 +1,2 @@
+1;Marina Souza;marina@escolahorizonte.edu.br;Matemática;1
+2;Carlos Lima;carlos@aurora.edu.br;Ciências;2
